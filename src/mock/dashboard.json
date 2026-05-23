@@ -1,0 +1,95 @@
+{
+  "today": {
+    "subtitle": "17 mai 2026 · Sezon activ",
+    "kpis": [
+      { "label": "Comenzi active", "value": "47", "delta": "+8 față de ieri", "deltaKind": "up" },
+      { "label": "Venit astăzi", "value": "4.820 lei", "valueMono": true, "delta": "+12%", "deltaKind": "up" },
+      { "label": "Rată ocupare echipament", "value": "68%", "delta": "−4%", "deltaKind": "down" },
+      { "label": "Monitori activi acum", "value": "11 / 14", "valueMono": true, "delta": null }
+    ],
+    "locations": [
+      { "id": "loc1", "name": "Predeal", "orders": 22, "revenue": "2.100 lei", "stock": 78, "monitors": "5 / 6", "status": "ok" },
+      { "id": "loc2", "name": "Sinaia", "orders": 18, "revenue": "1.640 lei", "stock": 71, "monitors": "3 / 4", "status": "ok" },
+      { "id": "loc3", "name": "Poiana Brașov", "orders": 7, "revenue": "1.080 lei", "stock": 42, "stockKind": "low", "monitors": "3 / 4", "status": "ok" },
+      { "id": "loc4", "name": "Azuga", "orders": 0, "revenue": "0 lei", "stock": 0, "stockKind": "empty", "monitors": "0 / 0", "status": "closed" }
+    ],
+    "alerts": [
+      { "id": "a1", "kind": "warn", "icon": "bi-exclamation-triangle-fill", "time": "acum 10 min", "html": "Stoc redus la <strong>Predeal</strong> — schiuri adult mărimea 165 cm (2 disponibile)" },
+      { "id": "a2", "kind": "bad", "icon": "bi-exclamation-octagon-fill", "time": "acum 1h", "html": "Comandă întârziată — <span class=\"mono\">SK-A-009</span> nereturnat de 2 ore (<strong>Sinaia</strong>)" },
+      { "id": "a3", "kind": "info", "icon": "bi-info-circle-fill", "time": "azi", "html": "Operator nou adăugat — Maria Popescu (<strong>Poiana Brașov</strong>)" }
+    ],
+    "activity": [
+      { "id": "act1", "time": "14:32", "loc": "Predeal", "html": "Comandă <span class=\"mono\">#1284</span> confirmată — <strong>320 lei</strong>" },
+      { "id": "act2", "time": "14:18", "loc": "Sinaia", "html": "Echipament <span class=\"mono\">SK-A-022</span> returnat" },
+      { "id": "act3", "time": "13:55", "loc": "Poiana Brașov", "html": "Rezervare monitor — Cristian I." },
+      { "id": "act4", "time": "13:40", "loc": "Predeal", "html": "Garanție reținută (daune) — <strong>200 lei</strong>" }
+    ],
+    "topEquipment": [
+      { "name": "Schi adult 165 cm", "pct": 90, "count": "142 închirieri" },
+      { "name": "Snowboard adult", "pct": 70, "count": "108 închirieri" },
+      { "name": "Clăpari mărimea 42", "pct": 55, "count": "84 închirieri" },
+      { "name": "Schi copil 120 cm", "pct": 40, "count": "61 închirieri" }
+    ]
+  },
+  "week": {
+    "subtitle": "Săptămâna 20 · 11 – 17 mai 2026",
+    "kpis": [
+      { "label": "Comenzi noi", "value": "284", "delta": "+18%", "deltaKind": "up" },
+      { "label": "Venit săptămânal", "value": "32.140 lei", "valueMono": true, "delta": "+9%", "deltaKind": "up" },
+      { "label": "Rată ocupare medie", "value": "72%", "delta": "+3%", "deltaKind": "up" },
+      { "label": "Garanții reținute", "value": "1.200 lei", "valueMono": true, "delta": "−2 cazuri", "deltaKind": "down" }
+    ],
+    "locations": [
+      { "id": "loc1", "name": "Predeal", "orders": 142, "revenue": "13.820 lei", "stock": 82, "monitors": "5 / 6", "status": "ok" },
+      { "id": "loc2", "name": "Sinaia", "orders": 98, "revenue": "9.760 lei", "stock": 74, "monitors": "3 / 4", "status": "ok" },
+      { "id": "loc3", "name": "Poiana Brașov", "orders": 44, "revenue": "8.560 lei", "stock": 55, "monitors": "3 / 4", "status": "ok" },
+      { "id": "loc4", "name": "Azuga", "orders": 0, "revenue": "0 lei", "stock": 0, "stockKind": "empty", "monitors": "0 / 0", "status": "closed" }
+    ],
+    "alerts": [
+      { "id": "a1", "kind": "warn", "icon": "bi-exclamation-triangle-fill", "time": "marți", "html": "Stoc redus pe categoria <strong>Snowboard adult</strong> la Predeal" },
+      { "id": "a2", "kind": "info", "icon": "bi-info-circle-fill", "time": "luni", "html": "Audit lunar de inventar programat pentru 22 mai" }
+    ],
+    "activity": [
+      { "id": "act1", "time": "vi 17", "loc": "Predeal", "html": "26 comenzi · <strong>2.100 lei</strong>" },
+      { "id": "act2", "time": "jo 16", "loc": "Sinaia", "html": "31 comenzi · <strong>3.240 lei</strong>" },
+      { "id": "act3", "time": "mi 15", "loc": "Poiana Brașov", "html": "12 comenzi · <strong>1.380 lei</strong>" },
+      { "id": "act4", "time": "ma 14", "loc": "Predeal", "html": "Operator nou — Maria Popescu" }
+    ],
+    "topEquipment": [
+      { "name": "Schi adult 165 cm", "pct": 95, "count": "612 închirieri" },
+      { "name": "Snowboard adult", "pct": 80, "count": "504 închirieri" },
+      { "name": "Clăpari mărimea 42", "pct": 62, "count": "388 închirieri" },
+      { "name": "Schi copil 120 cm", "pct": 48, "count": "302 închirieri" }
+    ]
+  },
+  "month": {
+    "subtitle": "Mai 2026 · Sezon activ",
+    "kpis": [
+      { "label": "Comenzi noi", "value": "1.120", "delta": "+22%", "deltaKind": "up" },
+      { "label": "Venit lunar", "value": "128.500 lei", "valueMono": true, "delta": "+14%", "deltaKind": "up" },
+      { "label": "Rată ocupare medie", "value": "69%", "delta": "+1%", "deltaKind": "up" },
+      { "label": "NPS clienți", "value": "62", "valueMono": true, "delta": "+4", "deltaKind": "up" }
+    ],
+    "locations": [
+      { "id": "loc1", "name": "Predeal", "orders": 562, "revenue": "55.800 lei", "stock": 84, "monitors": "5 / 6", "status": "ok" },
+      { "id": "loc2", "name": "Sinaia", "orders": 384, "revenue": "39.200 lei", "stock": 78, "monitors": "3 / 4", "status": "ok" },
+      { "id": "loc3", "name": "Poiana Brașov", "orders": 174, "revenue": "33.500 lei", "stock": 62, "monitors": "3 / 4", "status": "ok" },
+      { "id": "loc4", "name": "Azuga", "orders": 0, "revenue": "0 lei", "stock": 0, "stockKind": "empty", "monitors": "0 / 0", "status": "closed" }
+    ],
+    "alerts": [
+      { "id": "a1", "kind": "info", "icon": "bi-info-circle-fill", "time": "1 mai", "html": "Început sezon · stoc complet alocat" }
+    ],
+    "activity": [
+      { "id": "act1", "time": "S 20", "loc": "Predeal", "html": "142 comenzi · <strong>13.820 lei</strong>" },
+      { "id": "act2", "time": "S 19", "loc": "Sinaia", "html": "164 comenzi · <strong>14.500 lei</strong>" },
+      { "id": "act3", "time": "S 18", "loc": "Poiana Brașov", "html": "98 comenzi · <strong>11.200 lei</strong>" },
+      { "id": "act4", "time": "S 17", "loc": "Predeal", "html": "Vârf de sezon — capacitate 92%" }
+    ],
+    "topEquipment": [
+      { "name": "Schi adult 165 cm", "pct": 98, "count": "2.140 închirieri" },
+      { "name": "Snowboard adult", "pct": 84, "count": "1.870 închirieri" },
+      { "name": "Clăpari mărimea 42", "pct": 68, "count": "1.520 închirieri" },
+      { "name": "Schi copil 120 cm", "pct": 52, "count": "1.180 închirieri" }
+    ]
+  }
+}

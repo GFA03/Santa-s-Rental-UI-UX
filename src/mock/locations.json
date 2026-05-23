@@ -1,0 +1,6 @@
+[
+  { "id": "loc1", "name": "Predeal", "status": "open" },
+  { "id": "loc2", "name": "Sinaia", "status": "open" },
+  { "id": "loc3", "name": "Poiana Brașov", "status": "open" },
+  { "id": "loc4", "name": "Azuga", "status": "closed" }
+]

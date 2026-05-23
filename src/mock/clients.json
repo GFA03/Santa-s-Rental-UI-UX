@@ -1,0 +1,12 @@
+[
+  { "id": "c1", "name": "Familia Marin", "cnp": "1850301123456", "phone": "+40 721 234 567" },
+  { "id": "c2", "name": "Andrei Popescu", "cnp": "1900512345678", "phone": "+40 722 345 678" },
+  { "id": "c3", "name": "Maria Ionescu", "cnp": "2880420987654", "phone": "+40 723 456 789" },
+  { "id": "c4", "name": "Familia Dumitru", "cnp": "1750815345678", "phone": "+40 724 567 890" },
+  { "id": "c5", "name": "George Stan", "cnp": "1820704456789", "phone": "+40 725 678 901" },
+  { "id": "c6", "name": "Cristina Popa", "cnp": "2950312567890", "phone": "+40 726 789 012" },
+  { "id": "c7", "name": "Familia Antonescu", "cnp": "1801019678901", "phone": "+40 727 890 123" },
+  { "id": "c8", "name": "Daniel Vasile", "cnp": "1930608789012", "phone": "+40 728 901 234" },
+  { "id": "c9", "name": "Familia Georgescu", "cnp": "1860222345678", "phone": "+40 729 012 345" },
+  { "id": "c10", "name": "Ioana Lupu", "cnp": "2910610456789", "phone": "+40 730 123 456" }
+]

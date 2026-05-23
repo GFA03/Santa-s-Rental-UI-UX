@@ -1,17 +1,10 @@
-const LOCATIONS = [
-  { name: 'Predeal', orders: 22, revenue: '2.100 lei', stock: 78, monitors: '5 / 6', status: 'ok' },
-  { name: 'Sinaia', orders: 18, revenue: '1.640 lei', stock: 71, monitors: '3 / 4', status: 'ok' },
-  { name: 'Poiana Brașov', orders: 7, revenue: '1.080 lei', stock: 42, stockKind: 'low', monitors: '3 / 4', status: 'ok' },
-  { name: 'Azuga', orders: 0, revenue: '0 lei', stock: 0, stockKind: 'empty', monitors: '0 / 0', status: 'closed' },
-]
-
 const RANGES = [
   { id: 'today', label: 'Astăzi' },
   { id: 'week', label: 'Săptămână' },
   { id: 'month', label: 'Lună' },
 ]
 
-export default function LocationsCard({ range, onRangeChange }) {
+export default function LocationsCard({ rows, range, onRangeChange, onSelectLocation }) {
   return (
     <section className="card" aria-label="Performanță pe locații">
       <div className="card-head">
@@ -41,10 +34,17 @@ export default function LocationsCard({ range, onRangeChange }) {
           </tr>
         </thead>
         <tbody>
-          {LOCATIONS.map((loc) => (
-            <tr key={loc.name}>
+          {rows.map((loc) => (
+            <tr key={loc.id}>
               <td>
-                <a className="loc-link">{loc.name}</a>
+                <a
+                  className="loc-link"
+                  onClick={() => onSelectLocation?.(loc.id)}
+                  role="link"
+                  tabIndex={0}
+                >
+                  {loc.name}
+                </a>
               </td>
               <td className="num">{loc.orders}</td>
               <td className="num">{loc.revenue}</td>
@@ -73,7 +73,7 @@ export default function LocationsCard({ range, onRangeChange }) {
       </table>
 
       <div className="card-foot">
-        <a>Vezi detalii →</a>
+        <a onClick={() => onSelectLocation?.(rows[0]?.id)}>Vezi detalii →</a>
       </div>
     </section>
   )

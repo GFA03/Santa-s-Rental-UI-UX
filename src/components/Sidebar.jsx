@@ -1,19 +1,21 @@
-const NAV_ITEMS = [
-  { id: 'dashboard', label: 'Dashboard', icon: 'bi-grid-1x2' },
-  { id: 'locatii', label: 'Locații', icon: 'bi-geo-alt' },
-  { id: 'operatori', label: 'Operatori', icon: 'bi-people' },
-  { id: 'rapoarte', label: 'Rapoarte', icon: 'bi-bar-chart' },
-  { id: 'stoc', label: 'Stoc consolidat', icon: 'bi-box-seam' },
-]
+const DEFAULT_BOTTOM = { id: 'setari', label: 'Setări', icon: 'bi-gear' }
 
-export default function Sidebar({ active, onSelect }) {
+function go(item) {
+  if (item.route) {
+    window.location.hash = `#/${item.route}`
+  }
+}
+
+export default function Sidebar({ items, active, bottomItem = DEFAULT_BOTTOM }) {
   return (
     <nav className="sidebar" aria-label="Navigație principală">
-      {NAV_ITEMS.map((item) => (
+      {items.map((item) => (
         <button
           key={item.id}
           className={`nav-btn${active === item.id ? ' active' : ''}`}
-          onClick={() => onSelect(item.id)}
+          onClick={() => go(item)}
+          disabled={!item.route}
+          title={item.route ? undefined : 'Pagină indisponibilă în prototip'}
         >
           <i className={`bi ${item.icon}`}></i>
           <span>{item.label}</span>
@@ -21,11 +23,13 @@ export default function Sidebar({ active, onSelect }) {
       ))}
       <div className="nav-spacer"></div>
       <button
-        className={`nav-btn${active === 'setari' ? ' active' : ''}`}
-        onClick={() => onSelect('setari')}
+        className={`nav-btn${active === bottomItem.id ? ' active' : ''}`}
+        onClick={() => go(bottomItem)}
+        disabled={!bottomItem.route}
+        title={bottomItem.route ? undefined : 'Pagină indisponibilă în prototip'}
       >
-        <i className="bi bi-gear"></i>
-        <span>Setări</span>
+        <i className={`bi ${bottomItem.icon}`}></i>
+        <span>{bottomItem.label}</span>
       </button>
     </nav>
   )

@@ -1,11 +1,4 @@
-const ITEMS = [
-  { name: 'Schi adult 165 cm', pct: 90, count: '142 închirieri' },
-  { name: 'Snowboard adult', pct: 70, count: '108 închirieri' },
-  { name: 'Clăpari mărimea 42', pct: 55, count: '84 închirieri' },
-  { name: 'Schi copil 120 cm', pct: 40, count: '61 închirieri' },
-]
-
-export default function TopEquipmentCard() {
+export default function TopEquipmentCard({ items }) {
   return (
     <section className="card" aria-label="Top echipamente închiriate">
       <div className="card-head">
@@ -13,10 +6,10 @@ export default function TopEquipmentCard() {
           Top echipamente închiriate{' '}
           <span style={{ color: 'var(--text-2)', fontWeight: 400 }}>(luna curentă)</span>
         </div>
-        <span className="label">Top 4</span>
+        <span className="label">Top {items.length}</span>
       </div>
       <div className="top-list">
-        {ITEMS.map((it) => (
+        {items.map((it) => (
           <div className="top-row" key={it.name}>
             <span className="name">{it.name}</span>
             <div className="top-bar">
