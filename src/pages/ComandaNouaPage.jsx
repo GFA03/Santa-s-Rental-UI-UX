@@ -12,13 +12,7 @@ import { api } from '../api'
 import { useApi } from '../hooks/useApi'
 import { navigate } from '../hooks/useRoute'
 
-const NAV = [
-  { id: 'dashboard', label: 'Dashboard', icon: 'bi-grid-1x2', route: 'dashboard-admin' },
-  { id: 'comenzi', label: 'Comenzi', icon: 'bi-receipt', route: 'comenzi' },
-  { id: 'stoc', label: 'Stoc', icon: 'bi-box-seam' },
-  { id: 'monitori', label: 'Monitori', icon: 'bi-calendar3' },
-  { id: 'clienti', label: 'Clienți', icon: 'bi-people' },
-]
+import { NAV } from '../nav.js'
 
 const CURRENT_LOCATION_ID = 'loc1' // Predeal (gestionar's location)
 
@@ -115,13 +109,7 @@ export default function ComandaNouaPage() {
 
   return (
     <div className="shell">
-      <TopBar
-        location="Predeal"
-        userName="Maria P."
-        userRole="Gestionar"
-        avatarText="MP"
-        avatarTone="ok"
-      />
+      <TopBar location="Toate locațiile" userName="Andrei T." userRole="Administrator" avatarText="AT" avatarTone="info" />
       <div className="body with-summary">
         <Sidebar items={NAV} active="comenzi" />
 

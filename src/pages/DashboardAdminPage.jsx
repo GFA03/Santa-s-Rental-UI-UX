@@ -12,14 +12,7 @@ import Toast from '../components/Toast.jsx'
 import { api } from '../api'
 import { useApi } from '../hooks/useApi'
 
-const NAV = [
-  { id: 'dashboard', label: 'Dashboard', icon: 'bi-grid-1x2', route: 'dashboard-admin' },
-  { id: 'comenzi', label: 'Comenzi', icon: 'bi-receipt', route: 'comenzi' },
-  { id: 'locatii', label: 'Locații', icon: 'bi-geo-alt' },
-  { id: 'operatori', label: 'Operatori', icon: 'bi-people' },
-  { id: 'rapoarte', label: 'Rapoarte', icon: 'bi-bar-chart' },
-  { id: 'stoc', label: 'Stoc consolidat', icon: 'bi-box-seam' },
-]
+import { NAV } from '../nav.js'
 
 export default function DashboardAdminPage() {
   const [scope, setScope] = useState('all')
